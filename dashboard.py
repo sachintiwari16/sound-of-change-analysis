@@ -29,9 +29,8 @@ def main_dashboard():
     
     # --- Sidebar ---
     with st.sidebar:
-        st.title("🎼 Sound of Change")
-        st.markdown("Dashboard controls and options.")
-        st.markdown("---")
+        st.image("https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_White.png", width=200)
+        st.header("Dashboard Controls")
         
         # Define feature columns
         feature_cols = ['acousticness', 'danceability', 'energy', 'instrumentalness', 'liveness', 'loudness', 'speechiness', 'valence', 'tempo']
@@ -81,7 +80,7 @@ def main_dashboard():
             x='target',
             y=selected_col,
             color='target', # Use target for color
-            color_discrete_map={0: '#1DB954', 1: '#1F77B4'}, # Spotify green and a contrasting blue
+            color_discrete_map={0: 'blue', 1: 'red'}, # Consistent with the radar chart
             labels={'target': 'Target Label', selected_col: f'Mean {selected_col.title()}'},
             title=f'Mean {selected_col.title()} Comparison by Target',
             template='plotly_white'
@@ -108,11 +107,13 @@ def main_dashboard():
         fig_radar = go.Figure()
         # Add trace for Target 0
         fig_radar.add_trace(go.Scatterpolar(
-            r=processed_df.loc[0, radar_features_to_plot].values, theta=selected_radar_features, fill='toself', name='Target = 0'
+            r=processed_df.loc[0, radar_features_to_plot].values, theta=selected_radar_features, fill='toself', name='Target = 0',
+            line=dict(color='blue')
         ))
         # Add trace for Target 1
         fig_radar.add_trace(go.Scatterpolar(
-            r=processed_df.loc[1, radar_features_to_plot].values, theta=selected_radar_features, fill='toself', name='Target = 1'
+            r=processed_df.loc[1, radar_features_to_plot].values, theta=selected_radar_features, fill='toself', name='Target = 1',
+            line=dict(color='red')
         ))
         fig_radar.update_layout(
             polar=dict(radialaxis=dict(visible=True, range=[0, 1], showticklabels=False)),
