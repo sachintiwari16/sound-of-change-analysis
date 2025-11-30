@@ -1,48 +1,48 @@
-# The Sound of Change: Music Feature Analysis
+# 🎵 The Sound of Change: Music Feature Analysis
 
-A data analysis project that explores the sonic differences in music based on a binary classification label. This application processes a dataset of songs, aggregates their audio features (like danceability, energy, and acousticness), and provides both static and interactive visualizations to compare the sonic profiles of two distinct groups of songs.
+This data analysis project explores the sonic differences in music based on a binary classification label. The application processes a dataset of songs, aggregates their audio features (like danceability, energy, and acousticness), and provides both static and interactive visualizations to compare the sonic profiles of two distinct groups of songs.
 
 The project includes a main script for batch processing and an interactive web dashboard built with Streamlit for a more user-friendly analysis.
 
- <!-- It's recommended to replace this with a real screenshot of your dashboard -->
+<!-- It's recommended to replace this with a real screenshot of your dashboard -->
 
-# Key Features
+## Key Features
 
--   *Data Processing**: Cleans and aggregates song data from a CSV file using `pandas`.
--   *Feature Normalization**: Uses `numpy` to normalize features like `loudness` and `tempo` for accurate comparison on a 0-1 scale.
--   *Static Visualizations**: Generates and saves bar and radar charts to the `output/` directory using `matplotlib` and `seaborn`.
--   *Interactive Dashboard**: A user-friendly web application built with `Streamlit` and `Plotly` for dynamic data exploration.
+-   **Data Processing**: Cleans and aggregates song data from a CSV file using `pandas`.
+-   **Feature Normalization**: Uses `numpy` to normalize features like `loudness` and `tempo` for accurate comparison on a 0-1 scale.
+-   **Static Visualizations**: Generates and saves bar and radar charts to the `output/` directory using `matplotlib` and `seaborn`.
+-   **Interactive Dashboard**: A user-friendly web application built with `Streamlit` and `Plotly` for dynamic data exploration.
 
-# Data Source
+## Data Source
 
 This project is designed to work with a CSV file containing song data. The expected dataset should have various audio feature columns and a `target` column (containing values 0 or 1) for classification.
 
 The required columns are:
--   `acousticness`
--   `danceability`
--   `energy`
--   `instrumentalness`
--   `liveness`
--   `loudness`
--   `speechiness`
--   `valence`
--   `tempo`
--   `target`
+-   `acousticness`
+-   `danceability`
+-   `energy`
+-   `instrumentalness`
+-   `liveness`
+-   `loudness`
+-   `speechiness`
+-   `valence`
+-   `tempo`
+-   `target`
 
 A sample `data.csv` is expected to be in the `/data` directory.
 
-# Libraries & Dependencies
+## Libraries & Dependencies
 
 The project relies on the following major Python libraries:
 
--   `pandas` & `numpy` for data manipulation and numerical analysis.
--   `matplotlib` & `seaborn` for generating static plots.
--   `streamlit` for the interactive web dashboard.
--   `plotly` for creating interactive charts in the dashboard.
+-   `pandas` & `numpy` for data manipulation and numerical analysis.
+-   `matplotlib` & `seaborn` for generating static plots.
+-   `streamlit` for the interactive web dashboard.
+-   `plotly` for creating interactive charts in the dashboard.
 
 All dependencies are listed in the `requirements.txt` file.
 
-# Project Structure
+## Project Structure
 
 ```
 SOUND_OF_CHANGE_PROJECT/
@@ -72,6 +72,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 1.  *Clone the repository:**
  ```sh
     git clone <your-repository-url>
+    git clone https://github.com/sachintiwari16/sound-of-change-analysis.git
     cd sound_of_change_project
  ```
 
